@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+.DS_Store
+Thumbs.db
+*.log
+
+# Scraped reference copy (regenerate with npm run fetch-content -- --text-only)
+content-source/

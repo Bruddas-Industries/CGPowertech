@@ -1,0 +1,88 @@
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="preloader" aria-hidden="true">
+  <div class="preloader__inner">
+    <!-- @bars -->
+    <span class="preloader__label">CG Powertech</span>
+    <span class="preloader__count" data-preload-count>000</span>
+  </div>
+</div>
+<div class="curtain" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+<header class="site-header" data-header>
+  <div class="wrap site-header__inner">
+    <a class="site-header__logo" href="/index.html" aria-label="CG Powertech — home">
+      <img src="/img/brand/cg-powertech-logo-reversed.png" alt="CG Powertech" width="1000" height="223">
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <ul>
+        <li><a class="nav__link" data-nav="home" href="/index.html">Home</a></li>
+        <li><a class="nav__link" data-nav="about" href="/about.html">About</a></li>
+        <li class="has-mega" data-mega>
+          <button class="nav__link" type="button" data-nav="products" aria-expanded="false" aria-controls="mega">
+            Products &amp; Services <!-- @icon plus -->
+          </button>
+          <div class="mega" id="mega">
+            <div class="wrap">
+              <div class="mega__panel">
+                <a class="mega__card" href="/capital-equipment.html">
+                  <img src="/img/stock/cooling-towers-sm.webp" alt="" loading="lazy">
+                  <strong>Capital Equipment</strong>
+                  <span>Heat exchangers, HRSGs, deaerators, fans &amp; cooling towers</span>
+                </a>
+                <a class="mega__card" href="/valves-expansion-joints-steam-traps.html">
+                  <img src="/img/stock/handwheel-sm.webp" alt="" loading="lazy">
+                  <strong>Valves, Expansion Joints &amp; Steam Traps</strong>
+                  <span>Severe-service valves, bellows &amp; steam products</span>
+                </a>
+                <a class="mega__card" href="/services.html">
+                  <img src="/img/stock/welding-sm.webp" alt="" loading="lazy">
+                  <strong>Services</strong>
+                  <span>Field machining, valve repair, outage &amp; predictive maintenance</span>
+                </a>
+                <div class="mega__lines">
+                  <span class="eyebrow"><!-- @bars --> Five integrated service lines</span>
+                  <a href="/capital-equipment.html"><!-- @icon exchanger --> Capital Equipment</a>
+                  <a href="/valves-expansion-joints-steam-traps.html"><!-- @icon valve --> Flow Control &amp; Instrumentation</a>
+                  <a href="/services.html"><!-- @icon wrench --> Repair &amp; Reconditioning</a>
+                  <a href="/services.html"><!-- @icon outage --> Outage &amp; Aftermarket Support</a>
+                  <a href="/valves-expansion-joints-steam-traps.html"><!-- @icon bellows --> Thermal Transfer &amp; Movement</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a class="nav__link" data-nav="contact" href="/contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-phone" href="{{phoneHref}}"><!-- @icon phone --> {{phone}}</a>
+      <a class="btn" href="/contact.html#quote" data-magnetic>Request a Quote <!-- @icon arrow --></a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-menu-open><!-- @icon menu --></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu" data-mobile-menu>
+  <div class="mobile-menu__top">
+    <img src="/img/brand/cg-powertech-logo-reversed.png" alt="CG Powertech" width="1000" height="223">
+    <button class="menu-toggle" type="button" aria-label="Close menu" data-menu-close><!-- @icon close --></button>
+  </div>
+  <nav aria-label="Mobile">
+    <a href="/index.html" data-nav="home"><span class="mono">01</span>Home</a>
+    <a href="/about.html" data-nav="about"><span class="mono">02</span>About</a>
+    <a href="/products-services.html" data-nav="products"><span class="mono">03</span>Products &amp; Services</a>
+    <div class="sub">
+      <a href="/capital-equipment.html">Capital Equipment</a>
+      <a href="/valves-expansion-joints-steam-traps.html">Valves, Expansion Joints &amp; Steam Traps</a>
+      <a href="/services.html">Services</a>
+    </div>
+    <a href="/contact.html" data-nav="contact"><span class="mono">04</span>Contact</a>
+  </nav>
+  <div class="mobile-menu__foot">
+    <a href="{{phoneHref}}">T. {{phone}}</a>
+    <a href="mailto:{{email}}">{{email}}</a>
+    <span>Women-Owned &amp; Minority-Owned Business</span>
+  </div>
+</div>

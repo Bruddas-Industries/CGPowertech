@@ -1,0 +1,25 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b16">
+<meta property="og:site_name" content="CG Powertech">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preload" as="image" href="/img/brand/cg-powertech-logo-reversed.png">
+<script>
+  // Decide motion before first paint so nothing flashes. Falls back to fully
+  // visible content if the main script hasn't started within 4s.
+  (function (d, s) {
+    var h = d.documentElement;
+    var ok = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    h.classList.add(ok ? 'motion' : 'no-motion');
+    try {
+      if (ok && !s.getItem('cg-visited')) h.classList.add('first-visit');
+      if (ok && s.getItem('cg-curtain')) h.classList.add('curtain-in');
+    } catch (e) {}
+    if (ok) setTimeout(function () { if (!window.__cgReady) h.classList.replace('motion', 'no-motion'); }, 4000);
+  })(document, sessionStorage);
+</script>
+<link rel="stylesheet" href="/src/css/main.css">
+<script type="module" src="/src/js/main.js"></script>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>About Us | CG Powertech</title>
+  <meta name="description" content="CG Powertech, Inc. is a women- and minority-owned manufacturer's representative with over {{years}} years serving the power generation and process industries.">
+  <meta property="og:title" content="About CG Powertech">
+  <!-- @include head -->
+</head>
+<body data-page="about">
+  <!-- @include header -->
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero__bg"><img src="/img/stock/stacks-river.webp" alt="" data-parallax="0.2"></div>
+      <div class="wrap">
+        <ol class="breadcrumb" aria-label="Breadcrumb"><li><a href="/index.html">Home</a></li><li aria-current="page">About Us</li></ol>
+        <span class="eyebrow"><!-- @bars --> About CG Powertech</span>
+        <h1 id="page-title" data-split style="margin-top:1.25rem">Unparalleled <span class="accent">industry experience.</span></h1>
+        <p class="lede" data-reveal>A manufacturer's representative and recognized provider of products and services to the power generation and process industries for over {{years}} years.</p>
+        <div class="page-hero__meta" data-reveal>
+          <div><strong>{{years}}+</strong><span>Years in business</span></div>
+          <div><strong>{{brandCount}}+</strong><span>Manufacturers</span></div>
+          <div><strong>WOB · MOB</strong><span>Women &amp; minority owned</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap about-intro">
+        <div class="about-intro__copy">
+          <span class="eyebrow"><!-- @bars --> Our story</span>
+          <h2 class="statement" data-scrub-words style="color:var(--text)">Built on engineered products and service you can count on.</h2>
+          <p data-reveal><strong>CG Powertech, Inc.</strong> is a manufacturer's representative, established over {{years}} years ago. We are a recognized provider of products and services to the power generation and process industries — and what we deliver above all is <strong>industry experience</strong>.</p>
+          <p data-reveal>Our sales engineers and inside sales team work alongside utilities, independent power producers, OEMs, engineering firms and institutional facilities to specify, supply, repair and support the equipment that keeps them running.</p>
+        </div>
+        <figure class="about-figure" data-reveal>
+          <img src="/img/brand/20160211-101910.webp" alt="Multi-cell cooling tower installation" loading="lazy" data-parallax="0.12">
+          <figcaption>Cooling tower installation · CG Powertech</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--line" aria-labelledby="mission-title">
+      <div class="wrap">
+        <span class="eyebrow" id="mission-title"><!-- @bars --> Our mission</span>
+        <div class="mission">
+          <blockquote data-split>To offer our customers solutions to maintenance and operating problems by applying soundly engineered products and unparalleled aftermarket service.</blockquote>
+          <cite data-reveal>Customer satisfaction is the central foundation of CG Powertech, Inc.</cite>
+        </div>
+        <div class="pillars">
+          <article class="pillar" data-reveal data-spotlight>
+            <span class="mono">01 · ENGINEERED</span>
+            <h3>Soundly engineered products</h3>
+            <p>Capital equipment, valves and thermal products from {{brandCount}}+ proven manufacturers — matched to your application.</p>
+          </article>
+          <article class="pillar" data-reveal data-spotlight>
+            <span class="mono">02 · AFTERMARKET</span>
+            <h3>Unparalleled aftermarket service</h3>
+            <p>OEM spare parts, valve repair and reconditioning, field machining and complete outage support.</p>
+          </article>
+          <article class="pillar" data-reveal data-spotlight>
+            <span class="mono">03 · CUSTOMER</span>
+            <h3>Customer satisfaction first</h3>
+            <p>The central foundation of the company — and the reason customers have worked with us for decades.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- @include diversity -->
+
+    <section class="section" aria-labelledby="offer-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow"><!-- @bars --> What we offer</span>
+            <h2 id="offer-title" data-split style="margin-top:1rem">Five integrated service lines.</h2>
+          </div>
+          <p data-reveal>Everything a plant needs from a single, experienced representative.</p>
+        </div>
+        <!-- @render services:list -->
+      </div>
+    </section>
+
+    <section class="section section--line" aria-labelledby="customers-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow"><!-- @bars --> Our customers</span>
+            <h2 id="customers-title" data-split style="margin-top:1rem">The privilege of working with scores of customers.</h2>
+          </div>
+          <p data-reveal>Over the past two decades we've supported leaders across generation, engineering, healthcare and pharmaceuticals. Some of them are listed below.</p>
+        </div>
+        <div data-reveal>
+          <!-- @render customers -->
+        </div>
+      </div>
+    </section>
+
+    <!-- @include cta -->
+  </main>
+
+  <!-- @include footer -->
+</body>
+</html>

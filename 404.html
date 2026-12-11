@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Page Not Found | CG Powertech</title>
+  <meta name="robots" content="noindex">
+  <!-- @include head -->
+</head>
+<body data-page="404">
+  <!-- @include header -->
+  <main id="main" class="notfound">
+    <div>
+      <svg viewBox="0 0 200 140" fill="none" aria-hidden="true" class="schematic">
+        <path class="pipe" d="M0 100H60M140 100H200"/>
+        <circle class="gauge-face" cx="100" cy="80" r="56"/>
+        <path class="gauge-red" d="M51.5 108A56 56 0 0 1 44 80"/>
+        <line class="needle" x1="100" y1="80" x2="60" y2="112" data-needle-404/>
+        <circle cx="100" cy="80" r="5" fill="#ffba24"/>
+        <text class="label label--amber" x="100" y="110" text-anchor="middle">0 PSI</text>
+      </svg>
+      <span class="eyebrow"><!-- @bars --> Error 404 · Pressure drop</span>
+      <h1 style="margin-top:1rem">We lost pressure on that page.</h1>
+      <p>The page you're looking for has moved or no longer exists. Let's get you back on line.</p>
+      <a class="btn btn--lg" href="/index.html">Back to Home <!-- @icon arrow --></a>
+    </div>
+  </main>
+  <!-- @include footer -->
+</body>
+</html>

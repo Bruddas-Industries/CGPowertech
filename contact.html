@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Contact Us | CG Powertech</title>
+  <meta name="description" content="Contact CG Powertech in Pequannock, NJ — call {{phone}} or email {{email}} to reach a sales engineer.">
+  <meta property="og:title" content="Contact CG Powertech">
+  <!-- @include head -->
+</head>
+<body data-page="contact">
+  <!-- @include header -->
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero__bg"><img src="/img/stock/plant-dusk.webp" alt="" data-parallax="0.2"></div>
+      <div class="wrap">
+        <ol class="breadcrumb" aria-label="Breadcrumb"><li><a href="/index.html">Home</a></li><li aria-current="page">Contact Us</li></ol>
+        <span class="eyebrow"><!-- @bars --> Contact us</span>
+        <h1 id="page-title" data-split style="margin-top:1.25rem">Let's talk about <span class="accent">your plant.</span></h1>
+        <p class="lede" data-reveal>Reach our sales engineers and inside sales team directly, or send a message and we'll route it to the right person.</p>
+        <div class="page-hero__meta" data-reveal>
+          <div><strong><a href="{{phoneHref}}">{{phone}}</a></strong><span>Phone</span></div>
+          <div><strong><a href="mailto:{{email}}">{{email}}</a></strong><span>Email</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="team-title">
+      <div class="wrap">
+        <div class="cat-intro">
+          <div>
+            <span class="eyebrow"><!-- @bars --> Our team</span>
+            <h2 id="team-title" data-split style="margin-top:1rem">Sales engineers &amp; inside sales.</h2>
+          </div>
+          <p data-reveal>Primary contacts for quotes, service and accounts.</p>
+        </div>
+        <div class="team-grid">
+          <!-- @render team -->
+        </div>
+      </div>
+    </section>
+
+    <!-- @include contact-section -->
+  </main>
+
+  <!-- @include footer -->
+</body>
+</html>
