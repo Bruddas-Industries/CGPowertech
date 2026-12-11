@@ -4,6 +4,8 @@
 
 export const SITE = {
   name: 'CG Powertech, Inc.',
+  // Used for absolute share-preview URLs. Update if the site moves to a custom domain.
+  siteUrl: 'https://cg-powertech.vercel.app',
   short: 'CG Powertech',
   // Homepage says "Over 29 Years", About says "over 28 years" — confirm with the owner.
   years: 29,
